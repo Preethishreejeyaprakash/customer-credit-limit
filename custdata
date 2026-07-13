@@ -1,6 +1,7 @@
- {
+[
+  {
     "customerId": "100100000",
-    "customerName": "Rahul Sharma",
+    "customerName": "Sangeetha",
     "existingLimit": 50000,
     "availableCredit": 20000,
     "riskLevel": "Low",
@@ -8,7 +9,7 @@
   },
   {
     "customerId": "100200000",
-    "customerName": "Priya Singh",
+    "customerName": "Karthik",
     "existingLimit": 30000,
     "availableCredit": 5000,
     "riskLevel": "Medium",
@@ -16,9 +17,26 @@
   },
   {
     "customerId": "100300000",
-    "customerName": "Amit Kumar",
+    "customerName": "Priyadharshini",
     "existingLimit": 10000,
     "availableCredit": 1000,
     "riskLevel": "High",
     "status": "Blocked"
+  },
+  {
+    "customerId": "100400000",
+    "customerName": "Arun",
+    "existingLimit": 75000,
+    "availableCredit": 25000,
+    "riskLevel": "Low",
+    "status": "Active"
+  },
+  {
+    "customerId": "100500000",
+    "customerName": "Lakshmi",
+    "existingLimit": 120000,
+    "availableCredit": 40000,
+    "riskLevel": "High",
+    "status": "Under Review"
   }
+]
