@@ -1,0 +1,24 @@
+ {
+    "customerId": "100100000",
+    "customerName": "Rahul Sharma",
+    "existingLimit": 50000,
+    "availableCredit": 20000,
+    "riskLevel": "Low",
+    "status": "Active"
+  },
+  {
+    "customerId": "100200000",
+    "customerName": "Priya Singh",
+    "existingLimit": 30000,
+    "availableCredit": 5000,
+    "riskLevel": "Medium",
+    "status": "Active"
+  },
+  {
+    "customerId": "100300000",
+    "customerName": "Amit Kumar",
+    "existingLimit": 10000,
+    "availableCredit": 1000,
+    "riskLevel": "High",
+    "status": "Blocked"
+  }
