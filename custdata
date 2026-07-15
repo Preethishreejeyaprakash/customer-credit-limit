@@ -1,6 +1,7 @@
-[
+{
+"responseArray": [
   {
-    "customerId": "100100000",
+    "customerId": "1001",
     "customerName": "Sangeetha",
     "existingLimit": 50000,
     "availableCredit": 20000,
@@ -8,7 +9,7 @@
     "status": "Active"
   },
   {
-    "customerId": "100200000",
+    "customerId": "1002",
     "customerName": "Karthik",
     "existingLimit": 30000,
     "availableCredit": 5000,
@@ -29,7 +30,7 @@
     "existingLimit": 75000,
     "availableCredit": 25000,
     "riskLevel": "Low",
-    "status": "Active"
+    
   },
   {
     "customerId": "100500000",
@@ -40,3 +41,4 @@
     "status": "Under Review"
   }
 ]
+}
